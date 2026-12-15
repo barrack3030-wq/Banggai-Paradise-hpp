@@ -1,0 +1,320 @@
+{
+  "landTransport": [
+    {
+      "id": "land-leme-salakan",
+      "category": "land",
+      "name": "Leme-Leme – Salakan",
+      "price": 1300000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat / taxi"
+    },
+    {
+      "id": "land-salakan-tebing",
+      "category": "land",
+      "name": "Salakan – Tebing",
+      "price": 1000000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat / taxi"
+    },
+    {
+      "id": "land-salakan-mandel-pompon",
+      "category": "land",
+      "name": "Salakan – Mandel dan Pompon",
+      "price": 1000000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat / taxi"
+    },
+    {
+      "id": "land-luwuk-area",
+      "category": "land",
+      "name": "Luwuk Area All Destination",
+      "price": 300000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat area Luwuk"
+    },
+    {
+      "id": "land-luwuk-pulo-2",
+      "category": "land",
+      "name": "Luwuk – Pulo 2",
+      "price": 1300000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat menuju Pulo 2"
+    },
+    {
+      "id": "land-luwuk-kamumu-salodik",
+      "category": "land",
+      "name": "Luwuk – Kamumu + Salodik",
+      "price": 500000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat Air Terjun Kamumu & Salodik"
+    },
+    {
+      "id": "land-goa-babanang",
+      "category": "land",
+      "name": "Goa Babanang",
+      "price": 1000000,
+      "unit": "per_trip",
+      "notes": "Transportasi darat menuju Goa Babanang"
+    }
+  ],
+  "speedBoat": [
+    {
+      "id": "boat-paisu-pok-private",
+      "category": "speed_boat",
+      "name": "Luwuk – Paisu Pok Private",
+      "price": 3500000,
+      "unit": "per_trip",
+      "oneDayTripOnly": true,
+      "notes": "Charter private speed boat — khusus untuk One Day Trip (1 hari)"
+    },
+    {
+      "id": "boat-paisu-pok-public",
+      "category": "speed_boat",
+      "name": "Luwuk – Paisu Pok Public",
+      "price": 500000,
+      "unit": "per_person",
+      "notes": "Speed boat reguler per orang"
+    },
+    {
+      "id": "boat-banggai-laut-private",
+      "category": "speed_boat",
+      "name": "Banggai Laut Private (Bontolan, Long Beach, Oyama Beach)",
+      "price": 1500000,
+      "unit": "per_trip",
+      "notes": "Charter private speed boat gugusan Banggai Laut"
+    },
+    {
+      "id": "boat-mbuang-mbuang",
+      "category": "speed_boat",
+      "name": "Mbuang-Mbuang",
+      "price": 2000000,
+      "unit": "per_trip",
+      "notes": "Speed boat rute Mbuang-Mbuang"
+    }
+  ],
+  "publicFerry": [
+    {
+      "id": "ferry-luwuk-leme",
+      "category": "public_ferry",
+      "name": "Luwuk – Leme-Leme",
+      "price": 200000,
+      "unit": "per_person",
+      "includesRoomAndGuide": true,
+      "notes": "Termasuk kamar dan transportasi guide"
+    },
+    {
+      "id": "ferry-luwuk-salakan",
+      "category": "public_ferry",
+      "name": "Luwuk – Salakan",
+      "price": 200000,
+      "unit": "per_person",
+      "includesRoomAndGuide": true,
+      "notes": "Termasuk kamar dan transportasi guide"
+    }
+  ],
+  "localTransport": [
+    {
+      "id": "local-shuttle-dermaga",
+      "category": "local",
+      "name": "Transportasi Lokal Dermaga / Ojek",
+      "price": 100000,
+      "unit": "per_vehicle",
+      "notes": "Opsional untuk mobilisasi jarak pendek"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel-paisu-pok",
+      "region": "Paisu Pok",
+      "name": "Penginapan Paisu Pok",
+      "pricePerNight": 600000,
+      "maxGuestsPerRoom": 2,
+      "isGuideHotel": false,
+      "notes": "Berlaku untuk 1–2 orang per kamar"
+    },
+    {
+      "id": "hotel-luwuk",
+      "region": "Luwuk",
+      "name": "Hotel Luwuk",
+      "pricePerNight": 600000,
+      "maxGuestsPerRoom": 2,
+      "isGuideHotel": false,
+      "notes": "Berlaku untuk 1–2 orang per kamar"
+    },
+    {
+      "id": "hotel-salakan",
+      "region": "Salakan",
+      "name": "Penginapan Salakan",
+      "pricePerNight": 600000,
+      "maxGuestsPerRoom": 2,
+      "isGuideHotel": false,
+      "notes": "Berlaku untuk 1–2 orang per kamar"
+    },
+    {
+      "id": "hotel-guide-all",
+      "region": "Semua Wilayah",
+      "name": "Penginapan Guide semua wilayah",
+      "pricePerNight": 300000,
+      "maxGuestsPerRoom": 1,
+      "isGuideHotel": true,
+      "notes": "Tarif penginapan per malam per guide"
+    }
+  ],
+  "food": [
+    {
+      "id": "food-daily",
+      "name": "Food 1 day/person (include Guide)",
+      "price": 200000,
+      "unit": "per_person",
+      "includesGuide": true,
+      "notes": "Sudah termasuk konsumsi guide; jangan tambah porsi guide lagi"
+    },
+    {
+      "id": "food-snack",
+      "name": "Travel Snack/person",
+      "price": 50000,
+      "unit": "per_person",
+      "includesGuide": false,
+      "notes": "Snack perjalanan dihitung per peserta"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "dest-piala-waterfall",
+      "destinationId": "piala-waterfall",
+      "name": "Piala Waterfall",
+      "categoryLabel": "All Waterfall",
+      "priceLocal": 20000,
+      "suggestedTransportIds": ["land-luwuk-area"],
+      "notes": "Menggunakan tarif awal kategori All Waterfall"
+    },
+    {
+      "id": "dest-paisu-pok",
+      "destinationId": "paisu-pok",
+      "name": "Paisu Pok",
+      "categoryLabel": "Danau / Lagoon",
+      "priceLocal": 25000,
+      "priceForeign": 60000,
+      "hasForeignRate": true,
+      "suggestedTransportIds": ["boat-paisu-pok-private"],
+      "multiDaySuggestedTransportIds": ["ferry-luwuk-leme", "land-leme-salakan"],
+      "notes": "Tarif khusus Local Rp25.000 & Foreign Rp60.000 per orang"
+    },
+    {
+      "id": "dest-kawalu-bay",
+      "destinationId": "kawalu-bay",
+      "name": "Kawalu Bay",
+      "categoryLabel": "Teluk & Tebing",
+      "priceLocal": 10000,
+      "suggestedTransportIds": ["land-salakan-tebing"],
+      "notes": "Tiket masuk per peserta"
+    },
+    {
+      "id": "dest-paisu-batango",
+      "destinationId": "paisu-batango",
+      "name": "Paisu Batango",
+      "categoryLabel": "Lagoon",
+      "priceLocal": 10000,
+      "suggestedTransportIds": ["land-leme-salakan"],
+      "notes": "Tiket masuk per peserta"
+    },
+    {
+      "id": "dest-mandel-beach",
+      "destinationId": "mandel-beach",
+      "name": "Mandel Beach",
+      "categoryLabel": "Pantai",
+      "priceLocal": 10000,
+      "suggestedTransportIds": ["land-salakan-mandel-pompon"],
+      "notes": "Tiket masuk per peserta"
+    },
+    {
+      "id": "dest-pompon-beach",
+      "destinationId": "pompon-beach",
+      "name": "Pompon Beach",
+      "categoryLabel": "Pantai",
+      "priceLocal": 30000,
+      "suggestedTransportIds": ["land-salakan-mandel-pompon"],
+      "notes": "Tiket masuk per peserta"
+    },
+    {
+      "id": "dest-bontolan-beach",
+      "destinationId": "bontolan-beach",
+      "name": "Bontolan Beach",
+      "categoryLabel": "Pantai Banggai Laut",
+      "priceLocal": null,
+      "suggestedTransportIds": ["boat-banggai-laut-private"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    },
+    {
+      "id": "dest-long-beach",
+      "destinationId": "long-beach",
+      "name": "Long Beach",
+      "categoryLabel": "Pantai Banggai Laut",
+      "priceLocal": null,
+      "suggestedTransportIds": ["boat-banggai-laut-private"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    },
+    {
+      "id": "dest-oyama-beach",
+      "destinationId": "oyama-beach",
+      "name": "Oyama Beach",
+      "categoryLabel": "Pantai Banggai Laut",
+      "priceLocal": null,
+      "suggestedTransportIds": ["boat-banggai-laut-private"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    },
+    {
+      "id": "dest-kamumu-waterfall",
+      "destinationId": "kamumu-waterfall",
+      "name": "Kamumu Waterfall",
+      "categoryLabel": "All Waterfall",
+      "priceLocal": 20000,
+      "suggestedTransportIds": ["land-luwuk-kamumu-salodik"],
+      "notes": "Menggunakan tarif awal kategori All Waterfall"
+    },
+    {
+      "id": "dest-pulo-2",
+      "destinationId": "pulo-2",
+      "name": "Pulo 2",
+      "categoryLabel": "Pulau",
+      "priceLocal": null,
+      "suggestedTransportIds": ["land-luwuk-pulo-2"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    },
+    {
+      "id": "dest-poganda-beach",
+      "destinationId": "poganda-beach",
+      "name": "Poganda Beach",
+      "categoryLabel": "Pantai",
+      "priceLocal": 30000,
+      "suggestedTransportIds": ["land-leme-salakan"],
+      "notes": "Tiket masuk per peserta"
+    },
+    {
+      "id": "dest-goa-babanang",
+      "destinationId": "goa-babanang",
+      "name": "Goa Babanang",
+      "categoryLabel": "Goa & Alam",
+      "priceLocal": null,
+      "suggestedTransportIds": ["land-goa-babanang"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    },
+    {
+      "id": "dest-salodik",
+      "destinationId": "salodik",
+      "name": "Salodik",
+      "categoryLabel": "Air Terjun & Pemandian",
+      "priceLocal": null,
+      "suggestedTransportIds": ["land-luwuk-kamumu-salodik"],
+      "notes": "Harga tiket belum tersedia di database awal"
+    }
+  ],
+  "guide": {
+    "dailyRate": 500000,
+    "hotelPerNight": 300000
+  },
+  "drone": {
+    "batteryPrice": 600000,
+    "pilotDayPrice": 700000
+  }
+}

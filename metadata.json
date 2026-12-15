@@ -1,0 +1,8 @@
+{
+  "name": "Dapur Banggai Paradise",
+  "description": "Sistem internal operasional untuk menyusun paket wisata, menghitung modal perjalanan (HPP), mengatur margin keuntungan, dan membuat quotation pelanggan Banggai Paradise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

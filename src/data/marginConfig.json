@@ -1,0 +1,13 @@
+{
+  "defaultMarginPercent": 20,
+  "marginMethod": "markup",
+  "roundingStep": 50000,
+  "brand": {
+    "brandName": "Banggai Paradise",
+    "tagline": "Trip Costing & Profit Calculator",
+    "whatsappNumber": "+62 812-0000-0000",
+    "address": "Luwuk, Kabupaten Banggai, Sulawesi Tengah",
+    "email": "halo@banggaiparadise.id",
+    "logoDataUrl": null
+  }
+}

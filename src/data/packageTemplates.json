@@ -1,0 +1,154 @@
+[
+  {
+    "id": "tpl-private-1d",
+    "tripType": "Private Trip",
+    "name": "One Day Trip",
+    "durationDays": 1,
+    "nights": 0,
+    "referencePrice": 6000000,
+    "region": "Paisu Pok",
+    "destinationIds": ["paisu-pok"],
+    "notes": "Harga Rp6.000.000 merupakan harga referensi awal, bukan HPP."
+  },
+  {
+    "id": "tpl-private-4d",
+    "tripType": "Private Trip",
+    "name": "4 Days",
+    "durationDays": 4,
+    "nights": 3,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan & Banggai Laut",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach"
+    ],
+    "notes": "Paket standar 4 hari mencakup Luwuk, Paisu Pok, Salakan, dan Banggai Laut."
+  },
+  {
+    "id": "tpl-private-5d",
+    "tripType": "Private Trip",
+    "name": "5 Days",
+    "durationDays": 5,
+    "nights": 4,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan, Banggai Laut & Luwuk",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach",
+      "kamumu-waterfall"
+    ],
+    "notes": "Destinasi 4 hari ditambah Kamumu Waterfall."
+  },
+  {
+    "id": "tpl-private-6d",
+    "tripType": "Private Trip",
+    "name": "6 Days",
+    "durationDays": 6,
+    "nights": 5,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan, Banggai Laut & Pulo 2",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach",
+      "pulo-2"
+    ],
+    "notes": "Destinasi 4 hari ditambah Pulo 2."
+  },
+  {
+    "id": "tpl-open-1d",
+    "tripType": "Open Trip",
+    "name": "One Day Trip",
+    "durationDays": 1,
+    "nights": 0,
+    "referencePrice": null,
+    "region": "Paisu Pok",
+    "destinationIds": ["paisu-pok"],
+    "notes": "Open Trip 1 hari Paisu Pok."
+  },
+  {
+    "id": "tpl-open-4d",
+    "tripType": "Open Trip",
+    "name": "4 Days",
+    "durationDays": 4,
+    "nights": 3,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan & Banggai Laut",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach"
+    ],
+    "notes": "Open Trip 4 hari."
+  },
+  {
+    "id": "tpl-open-5d",
+    "tripType": "Open Trip",
+    "name": "5 Days",
+    "durationDays": 5,
+    "nights": 4,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan, Banggai Laut & Luwuk",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach",
+      "kamumu-waterfall"
+    ],
+    "notes": "Open Trip 5 hari termasuk Kamumu Waterfall."
+  },
+  {
+    "id": "tpl-open-6d",
+    "tripType": "Open Trip",
+    "name": "6 Days",
+    "durationDays": 6,
+    "nights": 5,
+    "referencePrice": null,
+    "region": "Banggai Kepulauan, Banggai Laut & Pulo 2",
+    "destinationIds": [
+      "piala-waterfall",
+      "paisu-pok",
+      "kawalu-bay",
+      "paisu-batango",
+      "mandel-beach",
+      "pompon-beach",
+      "bontolan-beach",
+      "long-beach",
+      "oyama-beach",
+      "pulo-2"
+    ],
+    "notes": "Open Trip 6 hari termasuk Pulo 2."
+  }
+]
